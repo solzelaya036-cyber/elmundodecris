@@ -111,13 +111,13 @@ function bossDraw(){
  if(B.t<300&&Math.floor(t/20)%2)T('¡Dispará notas con F / X / NOTA!',W/2,128,8,'#fff','center');
 }
 const TY=[
-{n:['CRIS','BATERISTA'],d:'Ritmo en las venas. Toca hasta con los cubiertos de la mesa.',k:['note','vinyl'],bg:'#7a2a5a'},
-{n:['CRIS','ESTUDIANTINA'],d:'Redoblante en mano y listo para el desfile de la primavera.',k:['star','bus'],bg:'#a8321f'},
+{n:['CRIS','BATERISTA'],d:'Aun sin banda. Ritmo en las venas. Escuela de rock.',k:['note','vinyl'],bg:'#7a2a5a'},
+{n:['CRIS','ESTUDIANTINA'],d:'Cuando va a ganar el Santa? Rompiendo parches. No va nunca a ensayo.',k:['star','bus'],bg:'#a8321f'},
 {n:['CRIS 60’S'],d:'Paz, amor y flores en el pelo. Todo muy psicodélico.',k:['sun','straw'],bg:'#2a9a6a'},
-{n:['CRIS','ELEGANTE'],d:'Traje impecable y muy buenos modales. Entra a cualquier fiesta.',k:['dia','bird'],bg:'#2a2a40'},
-{n:['CRIS CÓRDOBA','CAPITAL'],d:'Fernet con coca, cuarteto y a bailar toda la noche.',k:['heart'],bg:'#2a6ab0'},
-{n:['CRIS ESCUELA','SECUNDARIA'],d:'Guardapolvo, mochila y cero ganas de que suene el timbre.',k:['apple','sub'],bg:'#5a8ad0'},
-{n:['CRIS EN LA','PLAZA 9 DE JULIO'],d:'Mate en mano, palmeras y tarde tranquila en Posadas.',k:['fish','oct'],bg:'#c85a2a'}];
+{n:['CRIS','ELEGANTE'],d:'Traje impecable y muy buenos modales. Entra a cualquier XV. Se toma los daikiris.',k:['dia','bird'],bg:'#2a2a40'},
+{n:['CRIS CÓRDOBA','CAPITAL'],d:'Fernet con coca. Visitando a su hermanubi. Fue tantas veces que ya tiene ciudadania.',k:['heart'],bg:'#2a6ab0'},
+{n:['CRIS ESCUELA','SECUNDARIA'],d:'Evento canónico. Cuidado con las monjas.',k:['apple','sub'],bg:'#5a8ad0'},
+{n:['CRIS EN LA','PLAZA 9 DE JULIO'],d:'Farmeando aura. No hay otro lugar?.',k:['fish','oct'],bg:'#c85a2a'}];
 const TP=[P,P,{j:'#b04fff'},P,{j:'#1b4a8a'},{j:'#ffffff'},{j:'#3aa655'}];
 function calc(){const tot={},mx={};items.forEach(it=>{const k=Z[it.z].it[it.k];mx[k]=(mx[k]||0)+1;if(it.got)tot[k]=(tot[k]||0)+1});
  let best=-1,bi=0;const off=(items.filter(i=>i.got).length+hp)%7;
